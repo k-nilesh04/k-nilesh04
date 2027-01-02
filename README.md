@@ -76,17 +76,9 @@
 
 ### GitHub Statistics
 
-
-
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=k-nilesh04&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k-nilesh04/k-nilesh04/output/breakout-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k-nilesh04/k-nilesh04/output/breakout-contribution-graph.svg">
-  <img alt="breakout contribution graph" src="https://raw.githubusercontent.com/k-nilesh04/k-nilesh04/output/breakout-contribution-graph.svg">
-</picture>
 
 ---
 
