@@ -1,20 +1,95 @@
-# 👋 Hey, I'm Nilesh!
+<h1 align="center">K Nilesh</h1>
 
-### 💻 CSE Student | Developer | Tech Enthusiast
+<p align="center">
+  <b>CSE Undergraduate @ MSIT, New Delhi</b> · Full-Stack Developer · AI/ML Enthusiast
+</p>
 
-A Computer Science student passionate about **software development, web technologies, AI, and building real-world projects**.
+<p align="center">
+  Building real-world applications, exploring Artificial Intelligence, and turning ideas into products.
+</p>
 
-## 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=plastic&logo=render&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=plastic&logo=react) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=plastic&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=plastic&logo=redux&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=plastic&logo=godot-engine)
+<p align="center">
+  <a href="https://github.com/k-nilesh04">
+    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  
+  <a href="https://linkedin.com/in/k-nilesh04">
+    <img src="https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  
+</p>
 
-## 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=k-nilesh04&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+---
+
+### About Me
+
+- First-year B.Tech Computer Science student at **Maharaja Surajmal Institute of Technology (MSIT)**, affiliated with GGSIPU.
+- Exploring Machine Learning, Computer Vision, automation, and AI-powered systems.
+- Participated in hackathons, including **HackCBS 9.0**, where my team built SOLARIS.
+- Currently strengthening my foundations in Python, C++, DSA, and AI/ML.
+
+---
+
+### Toolbox
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-1E293B?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-1E293B?style=flat-square&logo=javascript&logoColor=white)
+
+**Frontend Development**
+
+![React](https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-1E293B?style=flat-square&logo=mongodb&logoColor=white)
+
+**AI / ML & Data Science**
+
+![NumPy](https://img.shields.io/badge/NumPy-1E293B?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-1E293B?style=flat-square&logo=Pandas&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-1E293B?style=flat-square&logo=Pydantic&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-1E293B?style=flat-square&logo=googlegemini&logoColor=white)
+
+**Developer Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-1E293B?style=flat-square&logo=github&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-1E293B?style=flat-square&logo=cloudflare&logoColor=white)
+
+---
+
+### Selected Projects
+
+| Project | Description | Tech Stack |
+| --- | --- | --- |
+| [**645 Run Club**](https://github.com/k-nilesh04/645-running-club) | Digital platform for a running community based in Dwarka, New Delhi, featuring member authentication and club management. | React · Node.js · MongoDB · Authentication |
+| [**SOLARIS**](https://github.com/k-nilesh04/SOLARIS_hackcbs) | AI-powered hackathon project developed at HackCBS 9.0. | React · TypeScript · Gemini API · Tailwind · FastAPI · MongoDB |
+| [**Weather Finder**](https://github.com/k-nilesh04) | Weather-focused web application exploring API integration and responsive frontend development. | JavaScript · React · APIs |
+
+---
+
+### GitHub Statistics
+
+
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=k-nilesh04&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k-nilesh04/k-nilesh04/output/breakout-contribution-graph-dark.svg" >
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/k-nilesh04/k-nilesh04/output/breakout-contribution-graph.svg" >
-  <img alt="breakout contribution graph" src="https://raw.githubusercontent.com/k-nilesh04/k-nilesh04/output/breakout-contribution-graph.svg" >
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k-nilesh04/k-nilesh04/output/breakout-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k-nilesh04/k-nilesh04/output/breakout-contribution-graph.svg">
+  <img alt="breakout contribution graph" src="https://raw.githubusercontent.com/k-nilesh04/k-nilesh04/output/breakout-contribution-graph.svg">
 </picture>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/k-nilesh04) 
+---
+
+<p align="center"><b>Building. Learning. Experimenting. Repeating.</b></p>
+
+<p align="center">If you're building something interesting, let's connect!</p>
